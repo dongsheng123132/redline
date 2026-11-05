@@ -1,0 +1,80 @@
+[
+  {
+    "action_id": "agent.catalog",
+    "surface": "cli",
+    "request_execution_id": "evidence-cli-agent.catalog",
+    "core_execution_id": "evidence-cli-agent.catalog"
+  },
+  {
+    "action_id": "agent.dispatch",
+    "surface": "cli",
+    "request_execution_id": "evidence-cli-agent.dispatch",
+    "core_execution_id": "evidence-cli-agent.dispatch"
+  },
+  {
+    "action_id": "archive.extract",
+    "surface": "cli",
+    "request_execution_id": "evidence-cli-archive.extract",
+    "core_execution_id": "evidence-cli-archive.extract"
+  },
+  {
+    "action_id": "archive.list",
+    "surface": "cli",
+    "request_execution_id": "evidence-cli-archive.list",
+    "core_execution_id": "evidence-cli-archive.list"
+  },
+  {
+    "action_id": "document.apply-track-changes",
+    "surface": "cli",
+    "request_execution_id": "evidence-cli-document.apply-track-changes",
+    "core_execution_id": "evidence-cli-document.apply-track-changes"
+  },
+  {
+    "action_id": "document.diff",
+    "surface": "cli",
+    "request_execution_id": "evidence-cli-document.diff",
+    "core_execution_id": "evidence-cli-document.diff"
+  },
+  {
+    "action_id": "document.formats",
+    "surface": "cli",
+    "request_execution_id": "evidence-cli-document.formats",
+    "core_execution_id": "evidence-cli-document.formats"
+  },
+  {
+    "action_id": "document.inspect",
+    "surface": "cli",
+    "request_execution_id": "evidence-cli-document.inspect",
+    "core_execution_id": "evidence-cli-document.inspect"
+  },
+  {
+    "action_id": "document.verify",
+    "surface": "cli",
+    "request_execution_id": "evidence-cli-document.verify",
+    "core_execution_id": "evidence-cli-document.verify"
+  },
+  {
+    "action_id": "agent.catalog",
+    "core_execution_id": "evidence-gui-agent.catalog",
+    "request_execution_id": "evidence-gui-agent.catalog",
+    "surface": "gui"
+  },
+  {
+    "action_id": "agent.dispatch",
+    "core_execution_id": "evidence-gui-agent.dispatch",
+    "request_execution_id": "evidence-gui-agent.dispatch",
+    "surface": "gui"
+  },
+  {
+    "action_id": "document.diff",
+    "core_execution_id": "evidence-gui-document.diff",
+    "request_execution_id": "evidence-gui-document.diff",
+    "surface": "gui"
+  },
+  {
+    "action_id": "document.inspect",
+    "core_execution_id": "evidence-gui-document.inspect",
+    "request_execution_id": "evidence-gui-document.inspect",
+    "surface": "gui"
+  }
+]

@@ -1,0 +1,256 @@
+{
+  "application": {
+    "description": "Universal document preview, annotation, diff, and AI handoff layer.",
+    "id": "org.redline.desktop",
+    "name": "Redline",
+    "source": "https://github.com/dongsheng123132/redline",
+    "version": "0.1.0"
+  },
+  "audit": {
+    "achieved": "AP-2",
+    "verified_at_runtime": true
+  },
+  "bindings": {
+    "entries": [
+      {
+        "action_id": "agent.catalog",
+        "declared_test": "tests/action-parity-bindings.test.mjs",
+        "status": "verified",
+        "surface": "cli"
+      },
+      {
+        "action_id": "agent.catalog",
+        "declared_test": "tests/action-parity-bindings.test.mjs",
+        "status": "verified",
+        "surface": "gui"
+      },
+      {
+        "action_id": "agent.dispatch",
+        "declared_test": "tests/action-parity-bindings.test.mjs",
+        "status": "verified",
+        "surface": "cli"
+      },
+      {
+        "action_id": "agent.dispatch",
+        "declared_test": "tests/action-parity-bindings.test.mjs",
+        "status": "verified",
+        "surface": "gui"
+      },
+      {
+        "action_id": "archive.extract",
+        "declared_test": "tests/action-parity-bindings.test.mjs",
+        "status": "verified",
+        "surface": "cli"
+      },
+      {
+        "action_id": "archive.list",
+        "declared_test": "tests/action-parity-bindings.test.mjs",
+        "status": "verified",
+        "surface": "cli"
+      },
+      {
+        "action_id": "document.apply-track-changes",
+        "declared_test": "tests/action-parity-bindings.test.mjs",
+        "status": "verified",
+        "surface": "cli"
+      },
+      {
+        "action_id": "document.diff",
+        "declared_test": "tests/action-parity-bindings.test.mjs",
+        "status": "verified",
+        "surface": "cli"
+      },
+      {
+        "action_id": "document.diff",
+        "declared_test": "tests/action-parity-bindings.test.mjs",
+        "status": "verified",
+        "surface": "gui"
+      },
+      {
+        "action_id": "document.formats",
+        "declared_test": "tests/action-parity-bindings.test.mjs",
+        "status": "verified",
+        "surface": "cli"
+      },
+      {
+        "action_id": "document.inspect",
+        "declared_test": "tests/action-parity-bindings.test.mjs",
+        "status": "verified",
+        "surface": "cli"
+      },
+      {
+        "action_id": "document.inspect",
+        "declared_test": "tests/action-parity-bindings.test.mjs",
+        "status": "verified",
+        "surface": "gui"
+      },
+      {
+        "action_id": "document.verify",
+        "declared_test": "tests/action-parity-bindings.test.mjs",
+        "status": "verified",
+        "surface": "cli"
+      }
+    ],
+    "required": 9,
+    "verified": 9,
+    "verified_percent": 100
+  },
+  "environment": {
+    "arch": "x64",
+    "node": "v22.14.0",
+    "os_release": "10.0.22631",
+    "platform": "win32"
+  },
+  "format": "action-parity.evidence/v1",
+  "generated_at": "2026-08-01T14:47:33.369Z",
+  "generator": {
+    "command": [
+      "cargo",
+      "run",
+      "--quiet",
+      "-p",
+      "redline-core",
+      "--example",
+      "export_action_registry"
+    ],
+    "cwd": "C:\\Users\\ZhuanZ\\Desktop\\claude\\redline-action-parity-pilot",
+    "duration_ms": 2582,
+    "exit_code": 0,
+    "manifest_matches": true,
+    "output_truncated": false,
+    "parse_error": null,
+    "passed": true,
+    "spawn_error": null,
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stdout_sha256": "7a7127532c3bba8a76803b5798201feb3ecb5b4f052cf41f36fe6786db2b77c7",
+    "timed_out": false
+  },
+  "report_sha256": "d4e8951116802638e91bf1b663244d5ede1d6b0a121cb62f5bfa5761dd17c8d1",
+  "source": {
+    "artifacts": [
+      {
+        "bytes": 11372032,
+        "path": "C:\\Users\\ZhuanZ\\Desktop\\claude\\redline-action-parity-pilot\\target\\debug\\redline-cli.exe",
+        "sha256": "9d120b9296d0d845d2c6dd64882ceae22e8d7ab484f14fbbd0b6b0de2fc86e0e"
+      }
+    ],
+    "git": {
+      "commit": "328ba0556fc5e5c4e2ecbf962793f7e18d7e18f6",
+      "dirty": true
+    },
+    "manifest": {
+      "path": "C:\\Users\\ZhuanZ\\Desktop\\claude\\redline-action-parity-pilot\\apps\\redline-desktop\\src\\generated\\action-parity.json",
+      "sha256": "3d4d2cc4943b97cc31475c07f7f5a48a68aa811922e853468b933c973b839105"
+    },
+    "plan": {
+      "path": "C:\\Users\\ZhuanZ\\Desktop\\claude\\redline-action-parity-pilot\\action-parity.verify.json",
+      "sha256": "ea4d13920bbcf55316adfc209b8ff6ef4e2f4e6f0e29be13090f6648d28179c0"
+    }
+  },
+  "spec_version": "0.5.0",
+  "static_validation": {
+    "evidence_status": "declared",
+    "issues": [],
+    "ok": true
+  },
+  "tests": [
+    {
+      "command": [
+        "node",
+        "tests/action-parity-bindings.test.mjs"
+      ],
+      "cwd": "C:\\Users\\ZhuanZ\\Desktop\\claude\\redline-action-parity-pilot",
+      "duration_ms": 6417,
+      "exit_code": 0,
+      "observations": [
+        {
+          "action_id": "agent.catalog",
+          "core_execution_id": "evidence-cli-agent.catalog",
+          "request_execution_id": "evidence-cli-agent.catalog",
+          "surface": "cli"
+        },
+        {
+          "action_id": "agent.dispatch",
+          "core_execution_id": "evidence-cli-agent.dispatch",
+          "request_execution_id": "evidence-cli-agent.dispatch",
+          "surface": "cli"
+        },
+        {
+          "action_id": "archive.extract",
+          "core_execution_id": "evidence-cli-archive.extract",
+          "request_execution_id": "evidence-cli-archive.extract",
+          "surface": "cli"
+        },
+        {
+          "action_id": "archive.list",
+          "core_execution_id": "evidence-cli-archive.list",
+          "request_execution_id": "evidence-cli-archive.list",
+          "surface": "cli"
+        },
+        {
+          "action_id": "document.apply-track-changes",
+          "core_execution_id": "evidence-cli-document.apply-track-changes",
+          "request_execution_id": "evidence-cli-document.apply-track-changes",
+          "surface": "cli"
+        },
+        {
+          "action_id": "document.diff",
+          "core_execution_id": "evidence-cli-document.diff",
+          "request_execution_id": "evidence-cli-document.diff",
+          "surface": "cli"
+        },
+        {
+          "action_id": "document.formats",
+          "core_execution_id": "evidence-cli-document.formats",
+          "request_execution_id": "evidence-cli-document.formats",
+          "surface": "cli"
+        },
+        {
+          "action_id": "document.inspect",
+          "core_execution_id": "evidence-cli-document.inspect",
+          "request_execution_id": "evidence-cli-document.inspect",
+          "surface": "cli"
+        },
+        {
+          "action_id": "document.verify",
+          "core_execution_id": "evidence-cli-document.verify",
+          "request_execution_id": "evidence-cli-document.verify",
+          "surface": "cli"
+        },
+        {
+          "action_id": "agent.catalog",
+          "core_execution_id": "evidence-gui-agent.catalog",
+          "request_execution_id": "evidence-gui-agent.catalog",
+          "surface": "gui"
+        },
+        {
+          "action_id": "agent.dispatch",
+          "core_execution_id": "evidence-gui-agent.dispatch",
+          "request_execution_id": "evidence-gui-agent.dispatch",
+          "surface": "gui"
+        },
+        {
+          "action_id": "document.diff",
+          "core_execution_id": "evidence-gui-document.diff",
+          "request_execution_id": "evidence-gui-document.diff",
+          "surface": "gui"
+        },
+        {
+          "action_id": "document.inspect",
+          "core_execution_id": "evidence-gui-document.inspect",
+          "request_execution_id": "evidence-gui-document.inspect",
+          "surface": "gui"
+        }
+      ],
+      "observations_error": null,
+      "output_truncated": false,
+      "passed": true,
+      "ref": "tests/action-parity-bindings.test.mjs",
+      "spawn_error": null,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "c86b5727bfe61f02c573e0f2db2f3c67a4073796003bd22e56c67b1b5d2c43ad",
+      "timed_out": false
+    }
+  ],
+  "verified": true
+}
