@@ -2,6 +2,8 @@
 
 **简体中文** · [English](./README.en.md)
 
+作者 / Author：贺去病（贺方升 / Dosen）· [hequbing.com](https://www.hequbing.com)
+
 > 对外工作品牌：**叠象 Stelora · 万能文件工作台**。
 > `叠象` / `Stelora` 尚待商标、商号和域名正式核验；核验前仓库、CLI、crate 和 Action ID
 > 继续使用 Redline，避免营销命名破坏技术兼容。

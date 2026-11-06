@@ -2,6 +2,8 @@
 
 [简体中文](./README.md) · **English**
 
+**Author / Maintainer：贺去病 (He Fangsheng / Dosen) · [hequbing.com](https://www.hequbing.com)**
+
 > Working public brand: **Stelora — Universal File Workspace** (`叠象` in Chinese).
 > The brand is pending formal trademark, company-name, and domain clearance. The repository,
 > CLI, crates, and Action IDs remain Redline until that work is complete.
