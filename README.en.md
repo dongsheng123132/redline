@@ -2,7 +2,7 @@
 
 [简体中文](./README.md) · **English**
 
-**Author / Maintainer：He Fangsheng (贺方升 / 贺去病; Dosen) · [hequbing.com](https://www.hequbing.com)**
+**Author / Maintainer：He Fangsheng (贺方升 / 贺去病; also known as Dosen) · [hequbing.com](https://www.hequbing.com)**
 
 > Working public brand: **Stelora — Universal File Workspace** (`叠象` in Chinese).
 > The brand is pending formal trademark, company-name, and domain clearance. The repository,

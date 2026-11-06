@@ -2,7 +2,7 @@
 
 **简体中文** · [English](./README.en.md)
 
-作者 / Author：He Fangsheng (贺方升 / 贺去病; Dosen)· [hequbing.com](https://www.hequbing.com)
+作者 / Author：He Fangsheng (贺方升 / 贺去病; also known as Dosen)· [hequbing.com](https://www.hequbing.com)
 
 > 对外工作品牌：**叠象 Stelora · 万能文件工作台**。
 > `叠象` / `Stelora` 尚待商标、商号和域名正式核验；核验前仓库、CLI、crate 和 Action ID
