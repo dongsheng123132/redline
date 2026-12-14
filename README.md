@@ -4,7 +4,7 @@
 
 作者 / Author：He Fangsheng (贺方升 / 贺去病; also known as Dosen)· [hequbing.com](https://www.hequbing.com)
 
-本项目的官网卡片：[Redline 文件工作台](https://www.hequbing.com/#p-redline)
+本项目在官网的专页：[Redline 文件工作台](https://www.hequbing.com/projects/redline)
 
 > 对外工作品牌：**叠象 Stelora · 万能文件工作台**。
 > `叠象` / `Stelora` 尚待商标、商号和域名正式核验；核验前仓库、CLI、crate 和 Action ID
@@ -210,4 +210,3 @@ Apache-2.0——带专利授权条款，方便被其他 agent 项目或商业产
 - [FastCP](https://github.com/dongsheng123132/fastcp): 为批量 U 盘部署与多目标复制设计，支持并行写入、增量复制和哈希校验，提供跨平台二进制。
 - [Open365](https://github.com/dongsheng123132/Open365): 公开源码的 Windows 维护工具，围绕清理、启动项与网络问题提供可查看的操作。
 
-全部项目见[官网项目索引](https://www.hequbing.com/#p-redline)。
