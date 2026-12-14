@@ -4,6 +4,8 @@
 
 作者 / Author：He Fangsheng (贺方升 / 贺去病; also known as Dosen)· [hequbing.com](https://www.hequbing.com)
 
+本项目的官网卡片：[Redline 文件工作台](https://www.hequbing.com/#p-redline)
+
 > 对外工作品牌：**叠象 Stelora · 万能文件工作台**。
 > `叠象` / `Stelora` 尚待商标、商号和域名正式核验；核验前仓库、CLI、crate 和 Action ID
 > 继续使用 Redline，避免营销命名破坏技术兼容。
@@ -199,3 +201,13 @@ Apache-2.0——带专利授权条款，方便被其他 agent 项目或商业产
 早期收敛过一次：先证明内核能被真实宿主（OpenCodex）用起来，独立 app 以后再说。
 
 推翻它的理由很具体：**寄生在别人的宿主里，永远拿不到「双击一个 zip 就打开」这个入口**，而那正是 WinRAR 的全部护城河。要取代它就得有自己的 exe、文件关联和右键菜单。内核仍然宿主无关，OpenCodex 那条路没断。
+
+<!-- xlink:related -->
+
+## 相关项目
+
+- [长文档一致性检查](https://github.com/dongsheng123132/doc-consistency): 离线检查编号、交叉引用、术语漂移和合稿遗漏。支持 Word、Markdown 与纯文本，发现附精确位置。
+- [FastCP](https://github.com/dongsheng123132/fastcp): 为批量 U 盘部署与多目标复制设计，支持并行写入、增量复制和哈希校验，提供跨平台二进制。
+- [Open365](https://github.com/dongsheng123132/Open365): 公开源码的 Windows 维护工具，围绕清理、启动项与网络问题提供可查看的操作。
+
+全部项目见[官网项目索引](https://www.hequbing.com/#p-redline)。
